@@ -18,5 +18,5 @@ if ! grep "^$DOCKER_DATA_USER" /etc/passwd >> /dev/null; then
 	/usr/sbin/useradd -m -p ggt -s /bin/bash $DOCKER_DATA_USER
 fi
 
-chown -R $DOCKER_DATA_USER: $DOCKER_DATA_DIRECTORY
+chown -R $DOCKER_DATA_USER: $DOCKER_DATA_DIRECTORY || true
 
